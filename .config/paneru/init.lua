@@ -4,7 +4,6 @@ paneru.setup {
     focus_follows_mouse = false,
     mouse_follows_focus = false,
     preset_column_widths = { 0.5, 0.66, 0.8, 1.0 },
-    animation_speed = 14.0,
   },
   swipe = {
     continuous = false,
